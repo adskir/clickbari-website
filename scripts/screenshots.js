@@ -33,6 +33,7 @@ const SITES = [
   { slug: "blackmobiledetailing", url: "https://www.blackmobiledetailing.com" },
   { slug: "barmobile", url: "https://barmobile.it" },
   { slug: "babygreensbari", url: "https://babygreensbari.it" },
+  { slug: "colamaria", url: "https://antoniocolamaria.it" },
   // Add new entries here once a project's site is ready to be reshot —
 ];
 
